@@ -2,7 +2,7 @@
   "name": "@exercism/highlightjs-arturo",
   "main": "src/arturo.js",
   "type": "module",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "scripts": {
     "build": "bun build src/arturo.ts --minify --outfile src/arturo.js",
     "test": "bun test",
@@ -16,5 +16,9 @@
   },
   "peerDependencies": {
     "typescript": "^5.5.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/exercism/highlightjs-arturo.git"
   }
 }
