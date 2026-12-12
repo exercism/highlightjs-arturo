@@ -2,7 +2,7 @@
   "name": "@exercism/highlightjs-arturo",
   "main": "src/arturo.js",
   "type": "module",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "scripts": {
     "build": "bun build src/arturo.ts --minify --outfile src/arturo.js",
     "test": "bun test",
