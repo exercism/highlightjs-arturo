@@ -1,0 +1,9 @@
+<span class="hljs-keyword">when</span> [
+    <span class="hljs-keyword">even?</span> n <span class="hljs-operator">-</span><span class="hljs-operator">&gt;</span> <span class="hljs-keyword">print</span> <span class="hljs-string">&quot;even&quot;</span>
+    <span class="hljs-literal">any</span> <span class="hljs-operator">-</span><span class="hljs-operator">&gt;</span> <span class="hljs-keyword">print</span> <span class="hljs-string">&quot;odd&quot;</span>
+]
+factorial<span class="hljs-operator">:</span> <span class="hljs-operator">$</span>[n] <span class="hljs-operator">-</span><span class="hljs-operator">&gt;</span> n <span class="hljs-operator">=</span> <span class="hljs-number">0</span> <span class="hljs-operator">?</span> <span class="hljs-operator">-</span><span class="hljs-operator">&gt;</span> <span class="hljs-number">1</span> <span class="hljs-operator">-</span><span class="hljs-operator">&gt;</span> n <span class="hljs-operator">*</span> <span class="hljs-keyword">factorial</span> n <span class="hljs-operator">-</span> <span class="hljs-number">1</span>
+sum<span class="hljs-operator">:</span> <span class="hljs-keyword">fold</span>.seed<span class="hljs-operator">:</span> <span class="hljs-number">0</span> xs [a b] <span class="hljs-operator">-</span><span class="hljs-operator">&gt;</span> a <span class="hljs-operator">+</span> b
+<span class="hljs-keyword">print</span> [<span class="hljs-literal">pi</span> <span class="hljs-literal">tau</span> <span class="hljs-literal">_</span> <span class="hljs-literal">typeError</span>]
+this\size
+
