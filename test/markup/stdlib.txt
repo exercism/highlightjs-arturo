@@ -1,0 +1,8 @@
+when [
+    even? n -> print "even"
+    any -> print "odd"
+]
+factorial: $[n] -> n = 0 ? -> 1 -> n * factorial n - 1
+sum: fold.seed: 0 xs [a b] -> a + b
+print [pi tau _ typeError]
+this\size
